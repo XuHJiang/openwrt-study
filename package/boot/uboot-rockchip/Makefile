@@ -325,11 +325,11 @@ define U-Boot/rock5a-rk3588s
     radxa_rock-5a
 endef
 
-define U-Boot/evb1-v10-rk3568
+define U-Boot/ok3568c-rk3568
   $(U-Boot/rk3568/Default)
   UBOOT_CONFIG:=evb-rk3568
   NAME:=Forlinx OK3568-C (EVB1 DTS trial)
-  BUILD_DEVICES:= forlinx_ok3568c_evb1-v10
+  BUILD_DEVICES:= forlinx_ok3568c
 endef
 
 UBOOT_TARGETS := \
@@ -367,7 +367,7 @@ UBOOT_TARGETS := \
   nanopi-r6c-rk3588s \
   nanopi-r6s-rk3588s \
   rock5a-rk3588s \
-  evb1-v10-rk3568
+  ok3568c-rk3568
 
 UBOOT_CONFIGURE_VARS += USE_PRIVATE_LIBGCC=yes
 

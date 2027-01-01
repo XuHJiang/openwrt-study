@@ -316,10 +316,10 @@ TARGET_DEVICES += xunlong_orangepi-r1-plus-lts
 # 拼接 SOC 前缀（见 rockchip/image/Makefile 的 DEVICE_DTS 推导规则），
 # 因此暂时复用主线 rk3568-evb1-v10.dts，待专用 DTS 完成后再改名为
 # forlinx_ok3568c 并切换到 rk3568-ok3568c.dts。
-define Device/forlinx_ok3568c_evb1-v10
+define Device/forlinx_ok3568c
   DEVICE_VENDOR := Forlinx
-  DEVICE_MODEL := OK3568-C (EVB1 DTS trial)
+  DEVICE_MODEL := OK3568-C
   SOC := rk3568
   DEVICE_PACKAGES :=
 endef
-TARGET_DEVICES += forlinx_ok3568c_evb1-v10
+TARGET_DEVICES += forlinx_ok3568c
